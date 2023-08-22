@@ -20,3 +20,6 @@
 
 ## 同盟について
 [こちらをクリック](https://github.com/karonyt/MakeCountry/wiki/%E5%90%8C%E7%9B%9F%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6)
+
+## 戦争
+[こちらをクリック](https://github.com/karonyt/MakeCountry/wiki/%E6%88%A6%E4%BA%89)
