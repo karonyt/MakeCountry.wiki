@@ -12,5 +12,8 @@
 ## 建国について
 [こちらをクリック](https://github.com/karonyt/MakeCountry/wiki/%E5%BB%BA%E5%9B%BD%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6)
 
+## 国の管理
+[こちらをクリック](https://github.com/karonyt/MakeCountry/wiki/%E5%9B%BD%E3%81%AE%E7%AE%A1%E7%90%86%E6%9C%AC)
+
 ## 同盟について
 [こちらをクリック](https://github.com/karonyt/MakeCountry/wiki/%E5%90%8C%E7%9B%9F%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6)
