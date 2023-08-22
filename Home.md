@@ -48,7 +48,8 @@
 ## countrylist 
 国の一覧を表示します
 
-## sethome §fいつでもテレポートできるHomeを設定します
+## sethome 
+いつでもテレポートできるHomeを設定します
 
 ## home 
 セットしたHomeにテレポートします
