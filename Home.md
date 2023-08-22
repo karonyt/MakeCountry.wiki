@@ -34,7 +34,7 @@
 ## alliance
 ### req <国名> 
 同盟の申請をします 
-### alliance check 
+### check 
 同盟の確認をします
 ### delete <国名>
 同盟を破棄します
