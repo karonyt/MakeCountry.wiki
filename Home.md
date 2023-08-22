@@ -1,1 +1,7 @@
-Welcome to the MakeCountry wiki!
+# ワールドへの導入
+## 実験的機能
+・ホリデークリエイターの特徴
+・ベータ API
+
+## ワールド作成後
+!setup とチャットに打って実行
