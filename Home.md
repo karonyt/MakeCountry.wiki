@@ -9,6 +9,9 @@
 ## コマンド一覧
 [こちらをクリック](https://github.com/karonyt/MakeCountry/wiki/%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%89%E4%B8%80%E8%A6%A7)
 
+## 土地について
+[こちらをクリック](https://github.com/karonyt/MakeCountry/wiki/%E5%9C%9F%E5%9C%B0%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6)
+
 ## 建国について
 [こちらをクリック](https://github.com/karonyt/MakeCountry/wiki/%E5%BB%BA%E5%9B%BD%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6)
 
