@@ -18,6 +18,9 @@
 ## 国の管理
 [こちらをクリック](https://github.com/karonyt/MakeCountry/wiki/%E5%9B%BD%E3%81%AE%E7%AE%A1%E7%90%86%E6%9C%AC)
 
+## 税金および国の維持費
+[こちらをクリック](https://github.com/karonyt/MakeCountry/wiki/%E7%A8%8E%E9%87%91%E3%81%8A%E3%82%88%E3%81%B3%E5%9B%BD%E3%81%AE%E7%B6%AD%E6%8C%81%E8%B2%BB)
+
 ## 同盟について
 [こちらをクリック](https://github.com/karonyt/MakeCountry/wiki/%E5%90%8C%E7%9B%9F%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6)
 
