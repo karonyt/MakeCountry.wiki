@@ -30,6 +30,9 @@
 ## 職業
 [こちらをクリック](https://github.com/karonyt/MakeCountry/wiki/%E8%81%B7%E6%A5%AD)
 
+## 管理者用金銭管理
+[こちらをクリック](https://github.com/karonyt/MakeCountry/wiki/%E7%AE%A1%E7%90%86%E8%80%85%E7%94%A8%E9%87%91%E9%8A%AD%E7%AE%A1%E7%90%86)
+
 ## 同盟について
 [こちらをクリック](https://github.com/karonyt/MakeCountry/wiki/%E5%90%8C%E7%9B%9F%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6)
 
